@@ -198,10 +198,10 @@ importers:
         version: 0.10.15(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.3)(@nuxt/schema@4.7.1)(aws4fetch@1.0.20)(confbox@0.3.1)(db0@0.3.4(better-sqlite3@13.2.0))(dotenv@17.4.2)(giget@3.3.1)(ioredis@5.11.1(supports-color@10.2.2))(jiti@2.7.0)(magic-string@1.4.3)(magicast@0.5.5)(mlly@1.8.2)(oxc-parser@0.151.0)(rolldown@1.3.4)(typescript@5.9.3)(unplugin@3.4.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.0(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.109.0)(sass@1.109.0)(terser@5.51.2)(yaml@2.9.0))(webpack@5.110.1(cssnano@9.9.0(postcss@8.5.34))(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34)))
       '@nuxtjs/seo':
         specifier: 5.3.16
-        version: 5.3.16(a7efaf18af5209817944660ec9b85bd0)
+        version: 5.3.16(53a4c60f7d7be2df3b3c7c096da29e2f)
       '@takumi-rs/core':
         specifier: ^2.14.0
-        version: 2.22.1(csstype@3.2.4)
+        version: 2.23.0(csstype@3.2.4)
       '@vueuse/core':
         specifier: ^14.4.0
         version: 14.4.0(vue@3.5.47(typescript@5.9.3))
@@ -219,7 +219,7 @@ importers:
         version: 4.7.1(1d8b426bcae58d97947a5f709297faf8)
       nuxt-og-image:
         specifier: ^6.8.0
-        version: 6.10.4(ef964bbe2f95b2e03971a66bf4a90dca)
+        version: 6.10.4(e6ef1777389cf8a0713fbd13fa77cd9a)
       nuxt-studio:
         specifier: 1.8.2
         version: 1.8.2(@nuxt/schema@4.7.1)(@oxc-project/types@0.151.0)(@parcel/watcher@2.6.0)(aws4fetch@1.0.20)(confbox@0.3.1)(db0@0.3.4(better-sqlite3@13.2.0))(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.1)(ioredis@5.11.1(supports-color@10.2.2))(rolldown@1.3.4)(rollup@4.68.8)(srvx@1.0.5)(vite@8.4.0(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.109.0)(sass@1.109.0)(terser@5.51.2)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))(webpack@5.110.1(cssnano@9.9.0(postcss@8.5.34))(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34))
@@ -3209,60 +3209,60 @@ packages:
   '@swc/helpers@0.5.23':
     resolution: {integrity: sha512-5lSsMOTXURePglDfvuAQUqkGek9Hg2kksOYay2m0+XR++b2NWYL/4sWyuvVBIs8oKnJaxkdi9whaL/sqN13afw==}
 
-  '@takumi-rs/core-darwin-arm64@2.22.1':
-    resolution: {integrity: sha512-cFVSNjAMbgOv0AC+acAt6E/VPaZowfzQjDG06s9GBaBx4riZs2onoDpYP4OrJ2qpaTBAsI8wQVfLVWjYhU/Bzg==}
+  '@takumi-rs/core-darwin-arm64@2.23.0':
+    resolution: {integrity: sha512-mzRiRFr2tchm7fgDlaqLdepyOaWs3cCeGTkYwjRQV9ph13x/7E23vd4BlAGy0aKXNJz7r6rQIjVknzYrTM4HPg==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [darwin]
 
-  '@takumi-rs/core-darwin-x64@2.22.1':
-    resolution: {integrity: sha512-4hhz+gy7hSKQpntHHv7LOijJQuAHKPsInOtnu05BtKivCEi2LOwt99oMW3j9c6gkocbGaFEdIxGDSGAAnC5Fwg==}
+  '@takumi-rs/core-darwin-x64@2.23.0':
+    resolution: {integrity: sha512-MT8TSjC62Jxd0kSsDUHa/Cd9cwoIiBRWUkylBAhf8IU8BXrY+3KVHhU9H0tsFr8lP+KD++kNVbpvwN0lTH/0Kg==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [darwin]
 
-  '@takumi-rs/core-linux-arm64-gnu@2.22.1':
-    resolution: {integrity: sha512-+YqJihKLMboNTse/ooADkwtL6spHi6JlI7Ql8tgxAAJJQ6arUSYh5z7e5oUKQbaVBFQTipRMFIhkneEcHkcPoA==}
+  '@takumi-rs/core-linux-arm64-gnu@2.23.0':
+    resolution: {integrity: sha512-c7qMB4bJH2tI6b9qVbeWLvQlX/2nornJ2lupw1yXmoPkMgXM2zrqvVmFh5uwLMGXEc+Nujwwekzt+l6p/LJWqw==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@takumi-rs/core-linux-arm64-musl@2.22.1':
-    resolution: {integrity: sha512-2OGab+DWKrkfEyQm+VCZXkEnCnJVF58a6bP00vzVkQuxiBG+RNrHfRx798RSo5uihT3/OmuLvOv2dAOtbHh0cQ==}
+  '@takumi-rs/core-linux-arm64-musl@2.23.0':
+    resolution: {integrity: sha512-4bZ0gbCA3mwyh0ATJAsS/KBpJk8IeSUtuEEWY3HqUfi9k5boqlNIj7jLkxRHCU5L3O+DV3E7+6s9MwqAn10gjw==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@takumi-rs/core-linux-x64-gnu@2.22.1':
-    resolution: {integrity: sha512-UCYXrbE1oFn2HvOYqGMTAzhcFlWdvH7q3viMdbmTlAzxb5Z+rsN9vGauL6MV01YLtWa/+erPYjbIxv44NkJgPQ==}
+  '@takumi-rs/core-linux-x64-gnu@2.23.0':
+    resolution: {integrity: sha512-RK2WWSU+QjWKYmTq2SZqEmAmTFjq7Q2RI6JOVwZq61goAjiNLRmdXMw6vEeVi+SzkmrogWVEDAFu4tAvcwYCJA==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@takumi-rs/core-linux-x64-musl@2.22.1':
-    resolution: {integrity: sha512-Cel/JcQKM8RgjPUlCwc7idzse902wCLi0DleOPdlIynNvofvC7nRXjxPUh7kuDppXPoFxa/UFlDfUMCKhdztwQ==}
+  '@takumi-rs/core-linux-x64-musl@2.23.0':
+    resolution: {integrity: sha512-iR2zwNDLlsaJJO4OqMVG3+j94HxfBn/h3ZGHrsTBOm6CWjFwrpjttyE5dAh+XzLZnIc0qHjUsFd9awmZY4aqsg==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@takumi-rs/core-win32-arm64-msvc@2.22.1':
-    resolution: {integrity: sha512-XFyL6ZtlkIj/cKctEKS5uve020zNKNdLPfwqo/mHTbZbRIyOIrSO42E+YoIIiuAPay7fIiswIW9gOuF5Gquf5g==}
+  '@takumi-rs/core-win32-arm64-msvc@2.23.0':
+    resolution: {integrity: sha512-QceITI42lmykiMgjffF3rFvrSfL1NzJxH3Vsxz5FHpvvyDXXtz1c2iEdBHUJpEaYp+uWIS30dCTnFhgLv0IGCQ==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [win32]
 
-  '@takumi-rs/core-win32-x64-msvc@2.22.1':
-    resolution: {integrity: sha512-cFFeThvOh4ZoP9TDvmlzSbHr7//YDZWh6tJDZljctCc+fiJpJJyerUNH7+0QEFWHfrOEAByOllcNVfzkyddcVQ==}
+  '@takumi-rs/core-win32-x64-msvc@2.23.0':
+    resolution: {integrity: sha512-2Na8bLnNWh3QQ0vfoJWNUB44fUk94AFMqg8j856gRN9LrzjF6C/ZWIbNe0EBn6APm7iDLYl3cxPi3YcVAlhexw==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [win32]
 
-  '@takumi-rs/core@2.22.1':
-    resolution: {integrity: sha512-/NT+uGosCmoTWzkZtZYQR5a+zUlLJtLDB56ogssPzJpEfvPW+giIeqT+cCJY1qKf5IG2+l9wJKEavQNIVZRsmQ==}
+  '@takumi-rs/core@2.23.0':
+    resolution: {integrity: sha512-G0vJKR/6P1I8+ZJuexthyqLpfWlB/gi7LafgTVqhXFRR/NDNq6IFb/yMQbPlUQBF8qKo4b+I7DZZO0umI8DlCA==}
     engines: {node: '>=18'}
     peerDependencies:
       csstype: '*'
@@ -3270,8 +3270,8 @@ packages:
       csstype:
         optional: true
 
-  '@takumi-rs/helpers@2.22.1':
-    resolution: {integrity: sha512-VYJj5sKV3DSDV9Rasl0Jwh3hN+S3j0aSlCabvf3xxIatXHokSM1q4/A9/xTZZ9+s6LDyp0D1Sdn17H8v2syS+g==}
+  '@takumi-rs/helpers@2.23.0':
+    resolution: {integrity: sha512-b2YeEAMC2+bZXlcRQy/Dm6srFNmyMbjn213OkrOdGRvlJxye9UT2O5tWIIbPT3iQRxHUnU/fc0S1lGuMmWXf1w==}
     engines: {node: '>=18'}
     peerDependencies:
       preact: ^10.0.0 || ^11.0.0
@@ -10643,14 +10643,14 @@ snapshots:
       - vite
       - vue
 
-  '@nuxtjs/seo@5.3.16(a7efaf18af5209817944660ec9b85bd0)':
+  '@nuxtjs/seo@5.3.16(53a4c60f7d7be2df3b3c7c096da29e2f)':
     dependencies:
       '@nuxt/kit': 4.5.2(magic-string@1.4.3)(magicast@0.5.5)(oxc-parser@0.151.0)(rolldown@1.3.4)(unplugin@3.4.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.0(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.109.0)(sass@1.109.0)(terser@5.51.2)(yaml@2.9.0))(webpack@5.110.1(cssnano@9.9.0(postcss@8.5.34))(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34)))
       '@nuxtjs/robots': 6.2.3(@nuxt/schema@4.7.1)(magic-string@1.4.3)(magicast@0.5.5)(nuxt@4.7.1(1d8b426bcae58d97947a5f709297faf8))(oxc-parser@0.151.0)(rolldown@1.3.4)(unplugin@3.4.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.0(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.109.0)(sass@1.109.0)(terser@5.51.2)(yaml@2.9.0))(webpack@5.110.1(cssnano@9.9.0(postcss@8.5.34))(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34)))(vite@8.4.0(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.109.0)(sass@1.109.0)(terser@5.51.2)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))(zod@4.6.7)
       '@nuxtjs/sitemap': 8.5.1(@nuxt/schema@4.7.1)(magic-string@1.4.3)(magicast@0.5.5)(nuxt@4.7.1(1d8b426bcae58d97947a5f709297faf8))(oxc-parser@0.151.0)(rolldown@1.3.4)(unplugin@3.4.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.0(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.109.0)(sass@1.109.0)(terser@5.51.2)(yaml@2.9.0))(webpack@5.110.1(cssnano@9.9.0(postcss@8.5.34))(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34)))(vite@8.4.0(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.109.0)(sass@1.109.0)(terser@5.51.2)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))(zod@4.6.7)
       nuxt: 4.7.1(1d8b426bcae58d97947a5f709297faf8)
       nuxt-link-checker: 5.3.0(@nuxt/schema@4.7.1)(aws4fetch@1.0.20)(db0@0.3.4(better-sqlite3@13.2.0))(ioredis@5.11.1(supports-color@10.2.2))(magicast@0.5.5)(nuxt@4.7.1(1d8b426bcae58d97947a5f709297faf8))(oxc-parser@0.151.0)(rolldown@1.3.4)(unplugin@3.4.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.0(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.109.0)(sass@1.109.0)(terser@5.51.2)(yaml@2.9.0))(webpack@5.110.1(cssnano@9.9.0(postcss@8.5.34))(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34)))(vite@8.4.0(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.109.0)(sass@1.109.0)(terser@5.51.2)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))(zod@4.6.7)
-      nuxt-og-image: 6.10.4(ef964bbe2f95b2e03971a66bf4a90dca)
+      nuxt-og-image: 6.10.4(e6ef1777389cf8a0713fbd13fa77cd9a)
       nuxt-schema-org: 6.3.2(b236855b6cbf9fba36907b3f2d09350a)
       nuxt-seo-utils: 8.5.1(8e3d00d32ea7c42fb30ddbeab3a5e7bf)
       nuxt-site-config: 4.2.3(@nuxt/schema@4.7.1)(magic-string@1.4.3)(magicast@0.5.5)(nuxt@4.7.1(1d8b426bcae58d97947a5f709297faf8))(oxc-parser@0.151.0)(rolldown@1.3.4)(unplugin@3.4.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.0(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.109.0)(sass@1.109.0)(terser@5.51.2)(yaml@2.9.0))(webpack@5.110.1(cssnano@9.9.0(postcss@8.5.34))(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34)))(vite@8.4.0(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.109.0)(sass@1.109.0)(terser@5.51.2)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))(zod@4.6.7)
@@ -11441,48 +11441,48 @@ snapshots:
     dependencies:
       tslib: 2.8.1
 
-  '@takumi-rs/core-darwin-arm64@2.22.1':
+  '@takumi-rs/core-darwin-arm64@2.23.0':
     optional: true
 
-  '@takumi-rs/core-darwin-x64@2.22.1':
+  '@takumi-rs/core-darwin-x64@2.23.0':
     optional: true
 
-  '@takumi-rs/core-linux-arm64-gnu@2.22.1':
+  '@takumi-rs/core-linux-arm64-gnu@2.23.0':
     optional: true
 
-  '@takumi-rs/core-linux-arm64-musl@2.22.1':
+  '@takumi-rs/core-linux-arm64-musl@2.23.0':
     optional: true
 
-  '@takumi-rs/core-linux-x64-gnu@2.22.1':
+  '@takumi-rs/core-linux-x64-gnu@2.23.0':
     optional: true
 
-  '@takumi-rs/core-linux-x64-musl@2.22.1':
+  '@takumi-rs/core-linux-x64-musl@2.23.0':
     optional: true
 
-  '@takumi-rs/core-win32-arm64-msvc@2.22.1':
+  '@takumi-rs/core-win32-arm64-msvc@2.23.0':
     optional: true
 
-  '@takumi-rs/core-win32-x64-msvc@2.22.1':
+  '@takumi-rs/core-win32-x64-msvc@2.23.0':
     optional: true
 
-  '@takumi-rs/core@2.22.1(csstype@3.2.4)':
+  '@takumi-rs/core@2.23.0(csstype@3.2.4)':
     dependencies:
-      '@takumi-rs/helpers': 2.22.1
+      '@takumi-rs/helpers': 2.23.0
     optionalDependencies:
-      '@takumi-rs/core-darwin-arm64': 2.22.1
-      '@takumi-rs/core-darwin-x64': 2.22.1
-      '@takumi-rs/core-linux-arm64-gnu': 2.22.1
-      '@takumi-rs/core-linux-arm64-musl': 2.22.1
-      '@takumi-rs/core-linux-x64-gnu': 2.22.1
-      '@takumi-rs/core-linux-x64-musl': 2.22.1
-      '@takumi-rs/core-win32-arm64-msvc': 2.22.1
-      '@takumi-rs/core-win32-x64-msvc': 2.22.1
+      '@takumi-rs/core-darwin-arm64': 2.23.0
+      '@takumi-rs/core-darwin-x64': 2.23.0
+      '@takumi-rs/core-linux-arm64-gnu': 2.23.0
+      '@takumi-rs/core-linux-arm64-musl': 2.23.0
+      '@takumi-rs/core-linux-x64-gnu': 2.23.0
+      '@takumi-rs/core-linux-x64-musl': 2.23.0
+      '@takumi-rs/core-win32-arm64-msvc': 2.23.0
+      '@takumi-rs/core-win32-x64-msvc': 2.23.0
       csstype: 3.2.4
     transitivePeerDependencies:
       - preact
       - react
 
-  '@takumi-rs/helpers@2.22.1': {}
+  '@takumi-rs/helpers@2.23.0': {}
 
   '@tanstack/virtual-core@3.17.8': {}
 
@@ -14990,7 +14990,7 @@ snapshots:
       - vue
       - zod
 
-  nuxt-og-image@6.10.4(ef964bbe2f95b2e03971a66bf4a90dca):
+  nuxt-og-image@6.10.4(e6ef1777389cf8a0713fbd13fa77cd9a):
     dependencies:
       '@clack/prompts': 1.8.1
       '@nuxt/kit': 4.6.1(@nuxt/schema@4.7.1)(confbox@0.3.1)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.3)(mlly@1.8.2)(oxc-parser@0.151.0)(rolldown@1.3.4)(unplugin@3.4.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.0(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.109.0)(sass@1.109.0)(terser@5.51.2)(yaml@2.9.0))(webpack@5.110.1(cssnano@9.9.0(postcss@8.5.34))(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34)))
@@ -15025,7 +15025,7 @@ snapshots:
       unplugin: 3.4.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.0(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.109.0)(sass@1.109.0)(terser@5.51.2)(yaml@2.9.0))(webpack@5.110.1(cssnano@9.9.0(postcss@8.5.34))(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34))
       unstorage: 1.17.6(aws4fetch@1.0.20)(db0@0.3.4(better-sqlite3@13.2.0))(ioredis@5.11.1(supports-color@10.2.2))
     optionalDependencies:
-      '@takumi-rs/core': 2.22.1(csstype@3.2.4)
+      '@takumi-rs/core': 2.23.0(csstype@3.2.4)
       '@unocss/config': 66.14.0
       '@unocss/core': 66.14.0
       fontless: 0.2.1(aws4fetch@1.0.20)(db0@0.3.4(better-sqlite3@13.2.0))(ioredis@5.11.1(supports-color@10.2.2))(vite@8.4.0(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.109.0)(sass@1.109.0)(terser@5.51.2)(yaml@2.9.0))
