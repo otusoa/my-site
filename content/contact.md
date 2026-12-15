@@ -10,5 +10,5 @@ description: 小林栄太へのお問い合わせはこのページです。
 
 メールでのご連絡も受け付けています。
 
-<eita@ptmi.jp>
+[eita@ptmi.jp](mailto:eita@ptmi.jp)
 ::
