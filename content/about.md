@@ -121,9 +121,9 @@ Web開発と研究の両方に取り組んでいます。
     ::::profile-step
     ---
     step: 6
-    indicator: '16'
-    title: 学内での合同LT大会 登壇（学内）
     year: 2026年8月
+    title: ドワンゴ合同LT大会 登壇（学内）
+    indicator: '16'
     ---
     ::::
 

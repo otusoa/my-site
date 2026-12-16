@@ -7,24 +7,14 @@ description: Vue.js・Nuxtを中心としたWeb開発、UI設計、認証・認�
 ## エンジニアリング
 
   :::profile-stepper
-    ::::profile-step
-    ---
-    step: 1
-    title: はじめてのいっぽ
-    year: 中学2年生 HTML / CSS Webサイトを作る楽しさ
-    ---
+    ::::profile-step{step="1" title="はじめてのいっぽ" year="中学2年生 HTML / CSS Webサイトを作る楽しさ"}
     中学2年生の頃、Minecraft配布マップの公式Webサイトを色々調べながら作り、達成感を覚え、Web系、特にCSS(とHTML)へ強い興味を抱き、HTML,CSSの基礎固めする。
 
     その頃、ブログというものに興味が湧きWordPressなるものを知る...
     ::::
 
-    ::::profile-step
-    ---
-    step: 2
-    title: ステップアップ
-    year: 中学3年生 PHP / WordPress CMS・動的サイト
-    ---
-    ![スクリーンショット-2026-08-31-121311](https://r2.eita.ptmi.jp/content/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2026-08-31-121311.png){.border-1.border-gray-800.border-solid height="" width=""}
+    ::::profile-step{step="2" title="ステップアップ" year="中学3年生 PHP / WordPress CMS・動的サイト"}
+    ![スクリーンショット-2026-08-31-121311](https://r2.eita.ptmi.jp/content/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2026-08-31-121311.png){height="" width="" .border-1.border-gray-800.border-solid}
 
     HTMLとCSSだけでは、できることに限界があったので次になぜかバックエンド系のPHPを学び始める。
 
@@ -39,12 +29,7 @@ description: Vue.js・Nuxtを中心としたWeb開発、UI設計、認証・認�
     現在はアーカイブされています。
     ::::
 
-    ::::profile-step
-    ---
-    step: 3
-    title: フロントエンドへ
-    year: 高校1年生 Vue.js / Nuxt コンポーネント指向
-    ---
+    ::::profile-step{step="3" title="フロントエンドへ" year="高校1年生 Vue.js / Nuxt コンポーネント指向"}
     WordPressからもっとステップアップしたいと考え、Laravelなどいじってみたがあまり肌に合わず。
 
     UIを作ることが好きだったので、色々なUIフレームワークがあって、面白そうなWebフロントエンド系に方向をチェンジしてみる。
@@ -63,9 +48,9 @@ description: Vue.js・Nuxtを中心としたWeb開発、UI設計、認証・認�
     ::::profile-step
     ---
     step: 4
-    indicator: 現在
     title: 技術だけはなく、、
     year: 高校2年生 認証・認可 / UI設計 / デザインシステム
+    indicator: 現在
     ---
     高校2年生になると、単にWebサイトやフロントエンドを作るだけでなく、チーム開発をする機会もあり、「複数人でどう開発をするか・共通認識を持つか」といった部分に関心が広がっていきました。
 
@@ -94,12 +79,28 @@ description: Vue.js・Nuxtを中心としたWeb開発、UI設計、認証・認�
 - Better Auth (認証・認可フレームワーク)
 - Prisma ORM
 - PHP
+
   - WordPress
 
 ### 勉強中
 
 - Golang
 - UI設計
+::
+
+::base-container
+## 貢献
+
+### Libredesk
+
+libredeskの日本語翻訳に少し貢献しました。
+
+- <https://github.com/abhinavxd/libredesk/pull/822>
+- <https://ja.crowdin.com/editor/libredesk/33/en-ja?view=side-by-side&filter=advanced&value=12&verbal_expression_scope=translations&translated_by_user=otusoa>
+
+
+
+![libredesk](https://r2.eita.ptmi.jp/content/libredesk.png)
 ::
 
 ::base-container
@@ -161,4 +162,6 @@ pnpm add @lism-ui-vue/nuxt
 ## リンク集
 
 GitHub： <https://github.com/otusoa/>
+
+Qiita: <https://qiita.com/eita_kobayashi>
 ::
