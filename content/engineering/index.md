@@ -79,6 +79,7 @@ description: Vue.js・Nuxtを中心としたWeb開発、UI設計、認証・認�
 - Better Auth (認証・認可フレームワーク)
 - Prisma ORM
 - PHP
+
   - WordPress
 
 ### 勉強中
@@ -99,7 +100,7 @@ libredeskの日本語翻訳に少し貢献しました。
 
 
 
-![libredesk-1](/libredesk-1.png)
+![libredesk-1](https://r2.eita.ptmi.jp/content/libredesk-1.png)
 ::
 
 ::base-container
