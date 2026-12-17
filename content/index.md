@@ -4,7 +4,8 @@ sitemap:
   loc: /
 ---
 
-:top-hero
+::top-hero
+::
 
 ::base-container
 ## 私について
@@ -21,11 +22,12 @@ sitemap:
   研究では、神理教を中心に、近代日本の宗教思想・教義について調べています。
   :::
 
-:base-button{arrow="right" text="eita.vueについて詳しく見てみる" to="/about"}
+  :::base-button{arrow="right" text="eita.vueについて詳しく見てみる" to="/about"}
+  :::
 ::
 
 ::base-container
-## 研究
+## 研究 (趣味)
 
 教派神道、特に神理教を中心として、近代日本における宗教思想・教義について研究しています。
 現在は、神理教やその教祖である佐野経彦を主な対象としながら、教義の形成、近代における神道思想について関心を持っています。
@@ -33,6 +35,7 @@ sitemap:
 ### 現在の主な関心
 
 - 神理教
+
   - 佐野経彦
 - 古神道
 
@@ -41,14 +44,14 @@ sitemap:
 - 『御教誡』に見る神理教の生活倫理
 - 佐野経彦と神理教の思想史的位置づけに関する考察
 
-  :::base-button
-  ---
-  align: start
-  arrow: right
-  text: 研究について詳しく見てみる
-  to: /research
-  ---
-  :::
+:::base-button
+---
+arrow: right
+text: 研究について詳しく見てみる
+to: /research
+align: start
+---
+:::
 ::
 
 ::base-container
@@ -64,14 +67,14 @@ Vue.js / Nuxtを中心にWeb開発をしています。
 - PitaMaiアカウント / 組織内の認証・認可基盤
 - LismUI-Vue / LismCSSをベースとした、Vue.js向けのラッパー兼UIフレームワーク
 
-  :::base-button
-  ---
-  align: start
-  arrow: right
-  text: 制作物を見る
-  to: /engineering#%E5%88%B6%E4%BD%9C%E7%89%A9project
-  ---
-  :::
+:::base-button
+---
+arrow: right
+text: 制作物を見る
+to: /engineering#%E5%88%B6%E4%BD%9C%E7%89%A9project
+align: start
+---
+:::
 
   :::base-container
   ## お問い合わせ
@@ -84,10 +87,10 @@ Vue.js / Nuxtを中心にWeb開発をしています。
 
     ::::base-button
     ---
-    align: start
     arrow: right
     text: お問い合わせ
     to: /contact
+    align: start
     ---
     ::::
   :::
