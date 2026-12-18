@@ -39,6 +39,7 @@ export default defineNuxtConfig({
   site: {
     url: 'https://eita.ptmi.jp',
     name: '小林栄太のポートフォリオサイト',
+    defaultLocale: 'ja',
   },
   sitemap: {
     sources: [

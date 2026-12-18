@@ -1,5 +1,6 @@
 ---
 title: 小林栄太(eita.vue)のポートフォリオ
+description: 小林栄太(eita.vue)のポートフォリオサイトです。研究・エンジニアリング・制作物などについて紹介しています。
 sitemap:
   loc: /
 ---
